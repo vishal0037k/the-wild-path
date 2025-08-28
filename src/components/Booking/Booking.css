@@ -1,0 +1,102 @@
+.booking-section {
+  background: #f8f5f0;
+  padding: 3rem 1rem;
+  text-align: center;
+  color: #333;
+}
+
+.booking-title {
+  font-size: 2rem;
+  color: #2f4f4f;
+  margin-bottom: 0.5rem;
+}
+
+.booking-subtitle {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 2rem;
+}
+
+.booking-subtitle span {
+  color: #d2691e; /* rust orange */
+  font-weight: bold;
+}
+
+.booking-form {
+  max-width: 90%;
+  margin: 0 auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: space-between;
+}
+
+.form-group {
+  flex: 1 1 45%; /* take ~45% width each on desktop */
+  text-align: left;
+  min-width: 250px;
+  margin-top: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #2f4f4f;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.7rem;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+  outline: none;
+  font-size: 1rem;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #d2691e;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* Full-width for textarea and button */
+.form-group.full-width {
+  flex: 1 1 100%;
+}
+
+.booking-btn {
+  width: 100%;
+  padding: 1rem;
+  background: #2f4f4f;
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 0.7rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.booking-btn:hover {
+  background: #d2691e;
+}
+
+/* Mobile optimization */
+@media (max-width: 768px) {
+  .form-group {
+    flex: 1 1 100%;
+  }
+}
